@@ -20,6 +20,8 @@ export default function App(){
  return <>
   <nav><img className="logo" src="/logo-nav.png" alt="LensByAdnan" onClick={()=>go('home')}/><span>
    <button onClick={()=>go('home')}>Explore</button>
+   <button onClick={()=>document.getElementById('about')?.scrollIntoView({behavior:'smooth'})}>About</button>
+   <button onClick={()=>document.getElementById('contact')?.scrollIntoView({behavior:'smooth'})}>Contact</button>
    {uid&&<button onClick={()=>go('liked')}>Liked</button>}
    {admin&&<button onClick={()=>go('admin')}>Dashboard</button>}
    <button onClick={()=>uid?(db.auth.signOut(),go('home')):go('login')}>{uid?'Log out':'Log in'}</button></span></nav>
@@ -33,7 +35,17 @@ export default function App(){
   {open!==undefined&&photos[open]&&<Viewer p={photos[open]} uid={uid} liked={likes.includes(photos[open].id)} setLikes={setLikes}
     move={d=>setOpen((open+d+photos.length)%photos.length)} close={()=>setOpen(undefined)} login={()=>go('login')}/>}
   <Chat photoId={open!==undefined?photos[open]?.id:undefined}/>
-  <footer>About: LensByAdnan is Adnan’s personal photography gallery.</footer></>
+  <footer>
+  <section id="about">
+    <h2>About</h2>
+    <p>I'm Adnan. I chase the beauty already written into existence, an infinity of stories hidden in its details. I wander with a lens, hoping to capture a fraction of its magnificence.</p>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:lensbyadnan@gmail.com">lensbyadnan@gmail.com</a></p>
+    <p><a href="https://instagram.com/poet.lens" target="_blank" rel="noreferrer">Instagram: @poet.lens</a></p>
+  </section>
+</footer></>
 }
 function Viewer({p,uid,liked,setLikes,move,close,login}:{p:Photo,uid?:string,liked:boolean,setLikes:any,move:(d:number)=>void,close:()=>void,login:()=>void}){
  const [url,setUrl]=useState(p.src),[zoom,setZoom]=useState(false)

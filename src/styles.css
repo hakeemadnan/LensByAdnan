@@ -25,3 +25,7 @@ button{cursor:pointer}button:hover,.on{border-color:#eee}
 
 nav{align-items:center}
 .logo{height:44px;max-width:100%;cursor:pointer}
+
+footer{text-align:center}
+footer section{max-width:600px;margin:60px auto}
+footer a{color:#d9bd8b}
