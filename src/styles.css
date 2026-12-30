@@ -29,3 +29,6 @@ nav{align-items:center}
 footer{text-align:center}
 footer section{max-width:600px;margin:60px auto}
 footer a{color:#d9bd8b}
+
+.social{display:flex;justify-content:center;gap:28px;font-size:28px}
+.social a:hover{color:#fff}
