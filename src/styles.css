@@ -22,3 +22,6 @@ button{cursor:pointer}button:hover,.on{border-color:#eee}
     background:linear-gradient(transparent 30%, #0c0c0d), url('/hero.jpg') center bottom/cover;
   }
   .hero h1,.hero p{margin:0;text-shadow:0 2px 12px #000a}
+
+nav{align-items:center}
+.logo{height:44px;max-width:100%;cursor:pointer}

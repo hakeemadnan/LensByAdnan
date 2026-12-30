@@ -18,7 +18,7 @@ export default function App(){
   return ()=>{live=false}},[view,cat,page,likes,uid])
  const go=(v:string)=>{setView(v);setPage(0);setOpen(undefined)}
  return <>
-  <nav><b onClick={()=>go('home')}>LensByAdnan</b><span>
+  <nav><img className="logo" src="/logo-nav.png" alt="LensByAdnan" onClick={()=>go('home')}/><span>
    <button onClick={()=>go('home')}>Explore</button>
    {uid&&<button onClick={()=>go('liked')}>Liked</button>}
    {admin&&<button onClick={()=>go('admin')}>Dashboard</button>}
