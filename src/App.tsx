@@ -1,5 +1,6 @@
 import {useEffect,useState,FormEvent} from 'react'
 import {db,loadPhotos,check,Photo} from './lib'
+import {FaEnvelope,FaInstagram} from 'react-icons/fa'
 import Admin from './Admin'
 export default function App(){
  const [view,setView]=useState('home'),[uid,setUid]=useState<string>(),[admin,setAdmin]=useState(false)
@@ -42,8 +43,10 @@ export default function App(){
   </section>
   <section id="contact">
     <h2>Contact</h2>
-    <p><a href="mailto:lensbyadnan@gmail.com">lensbyadnan@gmail.com</a></p>
-    <p><a href="https://instagram.com/poet.lens" target="_blank" rel="noreferrer">Instagram: @poet.lens</a></p>
+    <div className="social">
+      <a href="mailto:lensbyadnan@gmail.com" aria-label="Email" title="lensbyadnan@gmail.com"><FaEnvelope/></a>
+      <a href="https://instagram.com/poet.lens" target="_blank" rel="noreferrer" aria-label="Instagram" title="@poet.lens"><FaInstagram/></a>
+    </div>
   </section>
 </footer></>
 }
