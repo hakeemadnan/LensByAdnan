@@ -12,3 +12,13 @@ button{cursor:pointer}button:hover,.on{border-color:#eee}
 .panel>div{max-height:45vh;overflow:auto}.panel form{display:flex}.panel input{flex:1;min-width:0}
 .login,.upload{display:flex;flex-direction:column;max-width:420px;margin:30px auto}.upload{margin:20px 0;border:1px dashed #555;padding:14px}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}.row img{width:70px;height:50px;object-fit:cover}
+.hero{
+    min-height:80vh;
+    margin:0 -4vw 20px;
+    padding:0 4vw 8vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    background:linear-gradient(transparent 30%, #0c0c0d), url('/hero.jpg') center bottom/cover;
+  }
+  .hero h1,.hero p{margin:0;text-shadow:0 2px 12px #000a}

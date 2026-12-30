@@ -24,7 +24,7 @@ export default function App(){
    {admin&&<button onClick={()=>go('admin')}>Dashboard</button>}
    <button onClick={()=>uid?(db.auth.signOut(),go('home')):go('login')}>{uid?'Log out':'Log in'}</button></span></nav>
   {view==='login'?<Login done={()=>go('home')}/>:view==='admin'&&admin?<Admin cats={cats}/>:<main>
-   {view==='home'&&<header><h1>Capturing Moments.<br/>Preserving Stories.</h1><p>Photographs by Adnan.</p></header>}
+   {view==='home'&&<header className="hero"><h1>Capturing Moments.<br/>Preserving Stories.</h1><p>Photographs by Adnan.</p></header>}
    <div className="chips">{[{id:0,name:'All'},...cats].map(c=><button key={c.id} className={cat===c.id?'on':''} onClick={()=>{setCat(c.id);setPage(0)}}>{c.name}</button>)}</div>
    <div className="grid">{photos.map((p,i)=><img key={p.id} src={p.src} alt={p.title} loading="lazy" tabIndex={0} onClick={()=>setOpen(i)} onKeyDown={e=>e.key==='Enter'&&setOpen(i)}/>)}</div>
    {!photos.length&&<p className="empty">No photographs here yet.</p>}
